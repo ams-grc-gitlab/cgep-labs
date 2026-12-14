@@ -1,0 +1,3 @@
+# Compliant S3 Infrastructure
+
+This Terraform module provisions a security-hardened primary Amazon S3 bucket and a dedicated access-logging bucket. It enforces AES-256 server-side encryption, S3 bucket versioning, public access restrictions, and server access logging. The design supports NIST SP 800-53 control objectives including SC-28 (Protection of Information at Rest), AU-3 (Content of Audit Records), AU-6 (Audit Record Review, Analysis, and Reporting), CM-6 (Configuration Settings), and AC-3 (Access Enforcement). Security configurations are defined as code and can be independently validated through AWS CLI API calls.
