@@ -1,0 +1,15 @@
+[
+	{
+		"filename": "evidence/lab-4-3/cm6-noncompliant-plan.json",
+		"namespace": "compliance.cm6_aws",
+		"successes": 0,
+		"failures": [
+			{
+				"msg": "[CM-6] aws_s3_bucket.primary: missing required tags [\"ComplianceScope\"]. Remediation: add the missing tags or use provider default_tags.",
+				"metadata": {
+					"query": "data.compliance.cm6_aws.deny"
+				}
+			}
+		]
+	}
+]
