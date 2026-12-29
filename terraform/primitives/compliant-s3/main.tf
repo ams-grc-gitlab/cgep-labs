@@ -66,6 +66,15 @@ resource "aws_s3_bucket_versioning" "primary" {
   }
 }
 
+# AU-9: Support recovery of prior audit-log object versions.
+resource "aws_s3_bucket_versioning" "log" {
+  bucket = aws_s3_bucket.log.id
+
+  versioning_configuration {
+    status = "Enabled"
+  }
+}
+
 # AC-3: Access control, explicit deny on every public access vector.
 resource "aws_s3_bucket_public_access_block" "primary" {
   bucket                  = aws_s3_bucket.primary.id

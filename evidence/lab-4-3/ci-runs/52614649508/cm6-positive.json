@@ -1,0 +1,7 @@
+[
+	{
+		"filename": "terraform/primitives/noncompliant-s3/plan.json",
+		"namespace": "compliance.cm6_aws",
+		"successes": 1
+	}
+]
